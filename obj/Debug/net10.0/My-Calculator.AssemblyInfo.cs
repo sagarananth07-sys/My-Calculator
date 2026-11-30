@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("My-Calculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46c22ee0261cf0fe9136392828393545ab4344e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("My-Calculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("My-Calculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

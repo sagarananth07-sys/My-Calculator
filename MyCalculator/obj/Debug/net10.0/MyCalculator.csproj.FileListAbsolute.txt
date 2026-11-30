@@ -1,0 +1,15 @@
+/Users/sagarya/Documents/My-Calculator/MyCalculator/bin/Debug/net10.0/MyCalculator
+/Users/sagarya/Documents/My-Calculator/MyCalculator/bin/Debug/net10.0/MyCalculator.deps.json
+/Users/sagarya/Documents/My-Calculator/MyCalculator/bin/Debug/net10.0/MyCalculator.runtimeconfig.json
+/Users/sagarya/Documents/My-Calculator/MyCalculator/bin/Debug/net10.0/MyCalculator.dll
+/Users/sagarya/Documents/My-Calculator/MyCalculator/bin/Debug/net10.0/MyCalculator.pdb
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.AssemblyInfoInputs.cache
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.AssemblyInfo.cs
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.csproj.CoreCompileInputs.cache
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.sourcelink.json
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.dll
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/refint/MyCalculator.dll
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.pdb
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/MyCalculator.genruntimeconfig.cache
+/Users/sagarya/Documents/My-Calculator/MyCalculator/obj/Debug/net10.0/ref/MyCalculator.dll

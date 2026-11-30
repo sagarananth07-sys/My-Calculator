@@ -12,3 +12,4 @@
 /Users/sagarya/Documents/My-Calculator/obj/Debug/net10.0/My-Calculator.pdb
 /Users/sagarya/Documents/My-Calculator/obj/Debug/net10.0/My-Calculator.genruntimeconfig.cache
 /Users/sagarya/Documents/My-Calculator/obj/Debug/net10.0/ref/My-Calculator.dll
+/Users/sagarya/Documents/My-Calculator/obj/Debug/net10.0/My-Calculator.sourcelink.json
